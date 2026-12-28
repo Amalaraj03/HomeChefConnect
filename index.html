@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HomeChef Connect</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+       >
+
+    <style>
+
+        body {
+            margin: 0;
+            background-color: #f5f6f7;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222;
+        }
+        .login-btn {
+            font-size: 13px;
+            font-weight: bold;
+            padding: 6px 18px;
+            margin-left: 15px;
+        }
+        
+        .hero-content {
+            background-image:url("home.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: white;
+        }
+
+        .hero-content h1 {
+            font-size: 38px;
+            font-weight: 800;
+            line-height: 1.05;
+            margin-bottom: 12px;
+            max-width: 450px;
+        }
+
+        
+
+        .hero-buttons .btn {
+            font-size: 13px;
+            font-weight: 600;
+            margin-right: 6px;
+            padding: 8px 18px;
+        }
+
+        .hero-buttons .btn-warning {
+            color: #212529;
+        }
+
+        .category-section {
+            background-color: white;
+            padding: 18px 7% 22px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 14px;
+        }
+
+        .section-title h2 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 3px;
+        }
+
+        .section-title p {
+            color: #777;
+            font-size: 12px;
+            margin: 0;
+        }
+        .category-card img {
+            width: 100%;
+            height: 85px;
+            object-fit: cover;
+        }
+        .category-btn {
+            font-size: 15px;
+            padding: 3px 14px;
+            border-radius: 12px;
+        }
+        .food-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+        
+
+        .why-section {
+            background-color: orange;
+            padding: 20px 7% 25px;
+            text-align: center;
+        }
+
+        .why-box {
+            padding: 5px 15px;
+        }
+
+
+        .why-box p {
+            font-size: 11px;
+            color: #777;
+            margin: 0;
+        }
+
+        .why-icon {
+            width: 42px;
+            height: 42px;
+            margin: auto auto 1px;
+             border-radius: 50%;
+            background-color: #fff3cd;
+
+           
+        }
+        footer {
+            background-color: #212529;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+
+<body>
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+            🧑‍🍳HomeChef <span class="text-warning">Connect</span>
+        </a>
+             
+               <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="chefs.html">Chefs</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="menu.html">Menu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item ms-2">
+                    <a class="btn btn-warning px-4" href="login.html">
+                        👤Login
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+    </div>
+</nav>
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Homemade Food,<br>
+                <span>Made With Love</span>
+            </h1>
+
+            <p>
+                Discover delicious homemade food from
+                talented local home cooks near you.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="btn btn-warning">
+                    🍴 Explore Food
+                </button>
+
+                <button class="btn btn-outline-light">
+                    👥 Find Chefs
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+         <section class="category-section">
+
+        <div class="section-title">
+
+            <h2>Explore Homemade Food</h2>
+
+            <p>
+                Choose from different homemade food categories
+            </p>
+
+        </div>
+           <div class="row row-cols-1 row-cols-md-3 g-3">
+            <div class="col">
+               <div class="card food-card">
+                   <img src="image5-13_2048x.webp" alt="Chef Priya">
+                    <div class="card-body">
+                        <h5 class="card-title">  </h5>
+                        <p class="card-text">
+                            Fresh homemade
+                            Breakfast & Dinner.
+                        </p>
+                        <button class="btn btn-warning category-btn"> View Food</button>
+                    </div>
+                </div>
+             </div>
+                 
+            <div class="col">
+               <div class="card food-card">
+                   <img src="gulab-jamun-recipe-01.webp" alt="Chef Priya">
+                    <div class="card-body">
+                        <h5 class="card-title"> Sweets </h5>
+                        <p class="card-text">
+                           Delicious Homemade Sweets.
+                        </p>
+                        <button class="btn btn-warning category-btn"> View Food</button>
+                    </div>
+                </div>
+             </div>
+
+            <div class="col">
+               <div class="card food-card">
+                   <img src="samsosa.img" alt="Chef Priya">
+                    <div class="card-body">
+                        <h5 class="card-title"> Snacks </h5>
+                        <p class="card-text">
+                            Fresh homemade
+                            evening snacks.
+                        </p>
+                        <button class="btn btn-warning category-btn"> View Food</button>
+                    </div>
+                </div>
+             </div>
+
+        </div>
+
+    </section>
+
+    <section class="food-section">
+
+        <div class="section-title">
+
+            <h2>Featured Homemade Food</h2>
+
+            <p>
+                Fresh food prepared by local home cooks
+            </p>
+
+        </div>
+
+
+        <div class="row row-cols-1 row-cols-md-3 g-3">
+            <div class="col">
+               <div class="card food-card">
+                   <img src="chef1.jpg" alt="Chef Priya">
+                    <div class="card-body">
+                        <h5 class="card-title"> Chef Priya </h5>
+                        <p class="card-text">
+                            Fresh and quality homemade
+                            Breakfast & Dinner .
+                        </p>
+                        <button class="btn btn-warning category-btn"> View Menu</button>
+                   </div>
+                </div>
+            </div>
+
+            <div class="col">
+               <div class="card food-card">
+                   <img src="chef2.jpg" alt="Chef Priya">
+                    <div class="card-body">
+                        <h5 class="card-title"> Chef Ragav </h5>
+                        <p class="card-text">
+                            Sweet and Delicious homemade
+                             snacks.
+                        </p>
+                     <button class="btn btn-warning category-btn"> View Menu</button>
+                   </div>
+                </div>
+            </div>
+
+            
+            <div class="col">
+               <div class="card food-card">
+                   <img src="chef4.jpg" alt="Chef Priya">
+                    <div class="card-body">
+                        <h5 class="card-title"> Chef Raja </h5>
+                        <p class="card-text">
+                            Fresh and crispy homemade
+                            evening snacks.
+                        </p>
+                        <button class="btn btn-warning category-btn"> View Menu</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section class="why-section">
+
+        <h2>Why HomeChef Connect?</h2>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3">
+
+
+            <div class="col">
+
+                <div class="why-box">
+
+                    <div class="why-icon"> 👨‍🍳 </div>
+                    <h5>Local Home Cooks </h5>
+                    <p>Discover talented cooks near you.</p>
+                 </div>
+                </div>
+
+
+            <div class="col">
+                <div class="why-box">
+                  <div class="why-icon"> 🌿</div>
+                    <h5>Fresh Homemade Food</h5>
+                     <p> Fresh food prepared with care. </p>
+                   </div>
+                 </div>
+
+
+            <div class="col">
+                <div class="why-box">
+                   <div class="why-icon"> 📍</div>
+                    <h5>Local Customers</h5>
+                     <p> Connect with food lovers nearby. </p>
+                      </div>
+                    </div>
+
+        <div class="col">
+            <div class="why-box">
+                <div class="why-icon">₹</div>
+                <h5> Affordable Prices</h5>
+                <p> Enjoy homemade food at fair prices. </p>
+              </div>
+            </div>
+        </div>
+
+    </section>
+    <footer>
+
+        © 2026 HomeChef Connect. All Rights Reserved.
+
+    </footer>
+</body>
+
+</html>
